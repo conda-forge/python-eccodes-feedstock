@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.50.0"
+  version: "2.51.0"
 
 package:
   name: python-eccodes
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/ecmwf/eccodes-python/archive/${{ version }}.tar.gz
-  sha256: b720ffb5f1d062c9699d38cac2ddbbe3245e7b3eb4c895f92a9b4e42b1d724f4
+  sha256: 094af8b454cd78885ae24429342fd187664fe00a7a292f2223621b570bee8c92
 
 build:
   number: 0
